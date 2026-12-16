@@ -1,4 +1,4 @@
-Team project with Bhoomi Mehta and Deep Mehta. Original repo: https://github.com/Bhoomimehta14/ConnectED
+Team project by Krati Maheshwari, Bhoomi Mehta, Tanush Pillai and Iknoor Kaur. Original repo: https://github.com/Bhoomimehta14/ConnectED
 
 # ConnectED - Campus Networking Platform 🎓
 
